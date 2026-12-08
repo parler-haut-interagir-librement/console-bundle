@@ -1,9 +1,26 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/console-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles, and versions follow
 [Semantic Versioning](https://semver.org/).
+
+## 0.2.0-alpha - 2026-12-08
+
+A class is removed.
+
+### Changed
+
+- Requires the latest minor of each dependency (`symfony/service-contracts` 3.8), and of each development requirement
+  (`monolog/monolog` 3.13).
+- The `phil_console.clock` service is Symfony's `NativeClock`: `symfony/clock` moves from the development requirements
+  to the requirements.
+
+### Removed
+
+- `Infrastructure\Runtime\SystemClock`, the bundle's own clock of the system: Symfony's `NativeClock` replaces it.
 
 ## 0.1.0-alpha - 2026-11-11
 

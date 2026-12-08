@@ -1,6 +1,6 @@
 {
     "name": "phil/console-bundle",
-    "description": "Safer Symfony console commands: #[ForbidEnvironment] refusing a command in the listed kernel environments, #[ConfirmEnvironment] asking for the environment's name before it runs, --timestamps prefixing each output line with the time, --debug-phil printing the debug logs of chosen channels, a time and memory summary, and a lint of guarded commands",
+    "description": "Safer Symfony console commands: refuse a command in some environments, ask for confirmation before it runs, and add timestamps and timing to its output.",
     "license": "MIT",
     "type": "symfony-bundle",
     "keywords": [
@@ -24,18 +24,18 @@
         "php": ">=8.5",
         "psr/clock": "^1.0",
         "psr/container": "^2.0",
+        "symfony/clock": "^8.2",
         "symfony/config": "^8.2",
         "symfony/console": "^8.2",
         "symfony/dependency-injection": "^8.2",
         "symfony/event-dispatcher": "^8.2",
-        "symfony/service-contracts": "^3.6"
+        "symfony/service-contracts": "^3.8"
     },
     "require-dev": {
-        "monolog/monolog": "^3.0",
+        "monolog/monolog": "^3.13",
         "phpunit/phpunit": "^13.4",
         "psr/log": "^3.0",
         "roave/security-advisories": "dev-latest",
-        "symfony/clock": "^8.2",
         "symfony/framework-bundle": "^8.2",
         "symfony/http-kernel": "^8.2",
         "symfony/monolog-bundle": "^4.1",
@@ -58,7 +58,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
